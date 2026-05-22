@@ -1,0 +1,23 @@
+[
+{
+  "nombre": "parque poblado",
+  "latitud": 6.2104,
+  "longitud": -75.711,
+  "tiempoEstimado": 0,
+  "descripcion": "punto de inicio (parque tradivional y zona gastronomicac)"
+},
+{
+  "nombre": "parque comercial el tesoro",
+  "latitud": 6.2003,
+  "longitud": -75.5587,
+  "tiempoEstimado": 34,
+  "descripcion": "primera parada (mirador y comercio en la zona alta)"
+},
+{
+  "nombre": "museo el castillo",
+  "latitud": 6.1944,
+  "longitud": -75.5739,
+  "tiempoEstimado": 4,
+  "descripcion": "segunda parada (museo de estilo gotico )"
+}
+]
